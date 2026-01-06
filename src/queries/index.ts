@@ -1,2 +1,2 @@
-export * from './stacked-where';
-export * from './paginate';
+export * from "./stacked-where";
+export * from "./paginate";

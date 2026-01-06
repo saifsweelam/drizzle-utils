@@ -19,7 +19,7 @@ pnpm add drizzle-more
 Creates a SQLite enum-like column with runtime validation. Since SQLite lacks native enum support, this uses a TEXT column that validates values on insert/update.
 
 ```ts
-import { sqliteEnum } from 'drizzle-utils';
+import { sqliteEnum } from 'drizzle-more';
 
 const users = sqliteTable('users', {
   id: integer('id').primaryKey(),
@@ -36,7 +36,7 @@ Throws an error if an invalid value is provided.
 Applies pagination to a Drizzle query. Supports page-based or offset-based pagination.
 
 ```ts
-import { paginateQuery } from 'drizzle-utils';
+import { paginateQuery } from 'drizzle-more';
 
 // Page-based (page 2, 10 items per page)
 const results = await paginateQuery(db.select().from(users), { page: 2, limit: 10 });
@@ -56,7 +56,7 @@ const results = await paginateQuery(db.select().from(users), { offset: 20, limit
 Paginates a query and returns both the data and total count—useful for building paginated UIs.
 
 ```ts
-import { paginateWithTotal } from 'drizzle-utils';
+import { paginateWithTotal } from 'drizzle-more';
 
 const { total, data } = await paginateWithTotal(db, db.select().from(users), {
   page: 1,
@@ -85,7 +85,7 @@ const results = await db.select().from(users)
 This becomes unwieldy when building queries conditionally. `stackedWhereQuery` lets you call `.where()` multiple times—conditions are automatically combined with `AND`:
 
 ```ts
-import { stackedWhereQuery } from 'drizzle-utils';
+import { stackedWhereQuery } from 'drizzle-more';
 import { eq, gt } from 'drizzle-orm';
 
 // Basic usage - chain multiple where calls
@@ -111,7 +111,7 @@ const results = await query;
 Use `stackedWhereQuery` with `paginateWithTotal` for filtered, paginated results:
 
 ```ts
-import { stackedWhereQuery, paginateWithTotal } from 'drizzle-utils';
+import { stackedWhereQuery, paginateWithTotal } from 'drizzle-more';
 import { eq, gt } from 'drizzle-orm';
 
 const query = stackedWhereQuery(db.select().from(users).$dynamic())

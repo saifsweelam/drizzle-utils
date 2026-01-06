@@ -1,17 +1,17 @@
 {
-  "name": "tsdown-starter",
+  "name": "drizzle-utils",
   "type": "module",
   "version": "0.0.0",
-  "description": "A starter for creating a TypeScript package.",
-  "author": "Author Name <author.name@mail.com>",
+  "description": "A collection of utilities for Drizzle ORM.",
+  "author": "Seif El-Din Sweilam <saifsweelam@gmail.com>",
   "license": "MIT",
-  "homepage": "https://github.com/author/library#readme",
+  "homepage": "https://github.com/saifsweelam/drizzle-utils#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/author/library.git"
+    "url": "git+https://github.com/saifsweelam/drizzle-utils.git"
   },
   "bugs": {
-    "url": "https://github.com/author/library/issues"
+    "url": "https://github.com/saifsweelam/drizzle-utils/issues"
   },
   "exports": {
     ".": "./dist/index.mjs",

@@ -1,7 +1,7 @@
 import { and, type SQL } from "drizzle-orm";
 import type { AnySelect } from "../types";
 
-export type StackedWhereQuery<Q extends AnySelect> = Omit<Q, "run">;
+export type StackedWhereQuery<Q extends AnySelect> = Q;
 
 /**
  * Wraps a Drizzle query to allow stacking multiple `.where()` conditions.

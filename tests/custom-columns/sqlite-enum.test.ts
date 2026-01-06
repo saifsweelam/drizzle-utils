@@ -110,7 +110,7 @@ describe("sqliteEnum", () => {
 
       await expect(
         db
-        .insert(emptyTable)
+          .insert(emptyTable)
           // @ts-expect-error - intentionally passing invalid value
           .values({ id: 1, status: "anything" }),
       ).rejects.toThrow("Invalid enum value");

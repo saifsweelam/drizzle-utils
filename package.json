@@ -1,17 +1,29 @@
 {
-  "name": "drizzle-utils",
+  "name": "drizzle-more",
   "type": "module",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A collection of utilities for Drizzle ORM.",
   "author": "Seif El-Din Sweilam <saifsweelam@gmail.com>",
   "license": "MIT",
-  "homepage": "https://github.com/saifsweelam/drizzle-utils#readme",
+  "keywords": [
+    "drizzle-orm",
+    "drizzle",
+    "orm",
+    "database",
+    "typescript",
+    "sqlite",
+    "postgresql",
+    "mysql",
+    "utilities",
+    "utils"
+  ],
+  "homepage": "https://github.com/saifsweelam/drizzle-more#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/saifsweelam/drizzle-utils.git"
+    "url": "git+https://github.com/saifsweelam/drizzle-more.git"
   },
   "bugs": {
-    "url": "https://github.com/saifsweelam/drizzle-utils/issues"
+    "url": "https://github.com/saifsweelam/drizzle-more/issues"
   },
   "exports": {
     ".": "./dist/index.mjs",

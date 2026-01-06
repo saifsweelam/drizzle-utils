@@ -1,7 +1,7 @@
 {
   "name": "drizzle-utils",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A collection of utilities for Drizzle ORM.",
   "author": "Seif El-Din Sweilam <saifsweelam@gmail.com>",
   "license": "MIT",

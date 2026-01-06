@@ -1,15 +1,15 @@
-# drizzle-utils
+# drizzle-more
 
 A collection of utilities for [Drizzle ORM](https://orm.drizzle.team/) for non-trivial but still common uses.
 
 ## Installation
 
 ```bash
-npm install drizzle-utils
+npm install drizzle-more
 ```
 or
 ```bash
-pnpm add drizzle-utils
+pnpm add drizzle-more
 ```
 
 ## API
